@@ -1,0 +1,14 @@
+# Kasirneew v3 — jangan commit file rahasia / hasil build ke repo publik
+app/google-services.json
+app/debug.keystore
+*.keystore
+*.jks
+local.properties
+# Android build outputs
+build/
+app/build/
+.gradle/
+*.iml
+.idea/
+# OS
+.DS_Store
